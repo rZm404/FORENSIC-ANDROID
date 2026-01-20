@@ -4,9 +4,6 @@
 title: TP-240201-SebastienLavaux
 updated: 2024-01-20 17:45:08Z
 created: 2023-11-14 15:24:41Z
-latitude: 48.85661400
-longitude: 2.35222190
-altitude: 0.0000
 ---
 
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
