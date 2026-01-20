@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Android07
+comment1.params=str\ str2
+comment1.target=java.lang.String\ key(java.lang.String,\ java.lang.String)
+comment2.params=encrypted
+comment2.target=void\ bruteForce(java.lang.String)
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+numComments=4

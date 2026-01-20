@@ -1,0 +1,28 @@
+site_name: TP-240201-SebastienLavaux
+theme:
+  name: material
+  features:
+    - content.code.annotate
+    - content.code.select
+    - content.code.copy
+nav:
+  - Home: index.md
+  - Exercice Android n°01: Android01.md  
+  - Exercice Android n°02: Android02.md  
+  - Exercice Android n°03: Android03.md  
+  - Exercice Android n°05: Android05.md  
+  - Exercice Android n°07: Android07.md  
+  - Exercice Android n°08: Android08.md  
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences  
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
